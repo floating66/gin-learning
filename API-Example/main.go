@@ -1,0 +1,31 @@
+package main
+
+// 调用想要运行的函数
+func main() {
+	// FirstGin()
+    // PathParam()
+    // QueryParam()
+	// MulForm()
+	// QueryPostForm()
+	// MapParam()
+	// GroupingRoutes()
+	// Middleware()
+	// CustomRecovery()
+	// LogFile()
+	// CustomLog()
+	// SkipLog()
+	// LogColor()
+	// ModelBinding()
+	// CustomVa()
+	// OnlyBindQuery()
+	// BindQSorPostData()
+	// BindDefault()
+	// BindUrl()
+	// BindCustomUnmarsh()
+	// BindHeader()
+	// MultipartBind()
+	// Rendering()
+	// SecureJSON()
+	// JSONP()
+	ASciiJSON()
+}
