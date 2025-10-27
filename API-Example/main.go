@@ -27,5 +27,6 @@ func main() {
 	// Rendering()
 	// SecureJSON()
 	// JSONP()
-	ASciiJSON()
+	// ASciiJSON()
+	PureJSON()
 }
